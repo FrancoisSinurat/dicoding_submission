@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/0/908d0aa55ad5425a8e84d1f2f53e1db5/artifacts
+end_time: 1752011913316
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 908d0aa55ad5425a8e84d1f2f53e1db5
+run_name: delicate-deer-197
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1752011913191
+status: 4
+tags: []
+user_id: Asus

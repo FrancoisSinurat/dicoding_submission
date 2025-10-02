@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/0/b08ad1c7430c4e4aa7ab75902a0e4132/artifacts
+end_time: 1752012029650
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: b08ad1c7430c4e4aa7ab75902a0e4132
+run_name: stylish-midge-69
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1752012029564
+status: 4
+tags: []
+user_id: Asus
